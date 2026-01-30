@@ -1,0 +1,9 @@
+
+{
+  "name": "SmartCare AI",
+  "description": "An intelligent healthcare management platform featuring an AI symptom checker, bilingual support, and a real-time home service booking engine.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
